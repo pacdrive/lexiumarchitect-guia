@@ -3,6 +3,23 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Configurador de arquitecturas Lexium, PacDrive 3 y Modicon: controlador, ejes, robots Delta, Multicarrier e islas de E/S, con esquema, lista de materiales e informe para el cliente.">
+<meta name="theme-color" content="#0f2a1b">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="LexiumArchitect">
+<meta property="og:title" content="LexiumArchitect · Toda la máquina en una pantalla">
+<meta property="og:description" content="Configurador de arquitecturas Lexium, PacDrive 3 y Modicon: controlador, ejes, robots Delta, Multicarrier e islas de E/S, con esquema, lista de materiales e informe para el cliente.">
+<meta property="og:url" content="https://pacdrive.github.io/lexiumarchitect-guia/">
+<meta property="og:image" content="https://pacdrive.github.io/lexiumarchitect-guia/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="LexiumArchitect: esquema de una máquina con controlador, servodrives, robots e islas de E/S">
+<meta property="og:locale" content="es_ES">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="LexiumArchitect · Toda la máquina en una pantalla">
+<meta name="twitter:description" content="Configurador de arquitecturas Lexium, PacDrive 3 y Modicon: controlador, ejes, robots Delta, Multicarrier e islas de E/S, con esquema, lista de materiales e informe para el cliente.">
+<meta name="twitter:image" content="https://pacdrive.github.io/lexiumarchitect-guia/og-image.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230f2a1b'/%3E%3Cpath d='M9 8v16h14' fill='none' stroke='%233dcd58' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
 <title>LexiumArchitect · De la idea de máquina a la oferta en una sola herramienta</title>
 <style>
   :root{--g:#22a447;--g2:#3dcd58;--gd:#0f5c27;--ink:#14212b;--mut:#5b6b77;--line:#e1e7ec;--bg:#f4f6f8;--dark:#0c1a14}
@@ -134,6 +151,7 @@
   .flow.big .node .ico2{width:34px;height:34px;border-radius:9px;background:#e6f6ea;color:var(--g);display:flex;align-items:center;justify-content:center;font-weight:800;flex:none}
   .flow.big .node.lock{border-style:dashed}
 
+
   /* ---------- Lightbox ---------- */
   .lb{position:fixed;inset:0;background:rgba(5,12,8,.9);display:none;align-items:center;justify-content:center;z-index:50;padding:30px;cursor:zoom-out}
   .lb.on{display:flex}
@@ -154,6 +172,36 @@
     .stack .shot.b{position:static;width:100%;margin-top:16px}
     .stack{padding-bottom:0}
   }
+
+  @media (max-width:600px){
+    body{overflow-x:hidden}
+    .wrap,.shot-hero{padding:0 16px}
+    .hero{padding-top:40px}
+    .kicker{font-size:.74rem}
+    .hero h1{font-size:1.85rem;letter-spacing:-.6px;margin:14px 0 12px}
+    .hero p.sub{font-size:1rem;line-height:1.55}
+    .btn{padding:10px 16px;font-size:.92rem}
+    .shot-hero{margin-top:30px}
+    .caption-hero{font-size:.78rem;padding:8px 10px 10px}
+    .stats .wrap{grid-template-columns:1fr 1fr;padding:0}
+    .stat{padding:18px 10px;border-left:0;border-top:1px solid var(--line)}
+    .stat:nth-child(odd){border-right:1px solid var(--line)}
+    .stat b{font-size:1.15rem}
+    .stat span{font-size:.8rem;display:block;line-height:1.4;margin-top:4px}
+    section{padding:52px 0}
+    h2{font-size:1.5rem}
+    .lead{font-size:.98rem}
+    .scope{grid-template-columns:1fr}
+    .feature{margin-top:44px}
+    .feature h3{font-size:1.25rem}
+    .feature p,.feature li{font-size:.95rem}
+    .pgrid,.vgrid{margin-top:28px}
+    .v,.pcard{padding:18px}
+    .mcpbox{grid-template-columns:1fr}
+    .flow.big .node{min-width:0}
+    footer{font-size:.8rem}
+  }
+
 </style>
 </head>
 <body>
